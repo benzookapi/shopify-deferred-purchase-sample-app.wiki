@@ -9,4 +9,5 @@
 - Note that TBYB ships the product first to the customer for their free trial, but the payment mandate which happens on the due date is **NOT guaranteed to charge the amount successfully** because it does not use the authorisation at the checkout, but use the vaulted payment info to authorize and capture again. In this situation, pre-orders and subscriptions can pend the fulfillment if their payments fail, but TBYB cannot have that approach, so if the buyer cancel the used payment method as this PayPal example does or uses up the balance of their  prepaid card, etc., the merchant is possible to lose the product if they are malicious ignoring the backup invoice.
 
 # New customer account my page which supports deferred purchase options natively
-<img width="1193" alt="Screenshot 2023-09-20 at 8 12 38" src="https://github.com/benzookapi/shopify-deferred-purchase-sample-app/assets/899580/e953c3db-18a6-4c96-9220-22f5728d0468">
+<img width="1193" alt="Screenshot 2023-09-20 at 8 12 38" src="https://github.com/benzookapi/shopify-deferred-purchase-sample-app/assets/899580/0aa956ef-1ea6-40b3-9fe5-0b7d52e3c272">
+
